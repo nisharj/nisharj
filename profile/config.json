@@ -1,0 +1,75 @@
+{
+  "user": "nisharj",
+  "name": "Mohamednishar J",
+  "fullName": "Mohamednishar J",
+  "role": "Backend Developer",
+  "location": "Coimbatore, India",
+  "about": [
+    [
+      "HEAD → main",
+      "Building Loop, a bus-pass and tracking app"
+    ],
+    [
+      "learning",
+      "Practicing data structures in Java and learning AWS"
+    ],
+    [
+      "built",
+      "Built a real-time chat app with Spring Boot and WebSocket"
+    ]
+  ],
+  "stack": [
+    "Java",
+    "Spring Boot",
+    "Python",
+    "JavaScript",
+    "React",
+    "PostgreSQL",
+    "Redis",
+    "Git"
+  ],
+  "projects": [
+    [
+      "CareerReach",
+      "Career discovery and outreach workspace",
+      "Python · FastAPI",
+      "https://github.com/nisharj/CareerReach"
+    ],
+    [
+      "Loop",
+      "Bus passes, ticketing and tracking",
+      "TypeScript · Expo",
+      "https://github.com/nisharj/Transport-Pass-and-Tracking-System"
+    ],
+    [
+      "Chat App",
+      "Real-time chat with WebSocket and STOMP",
+      "Java · Spring Boot",
+      "https://github.com/nisharj/Chat-App"
+    ],
+    [
+      "NeuroFleetX",
+      "Urban fleet and traffic intelligence",
+      "Java · React",
+      "https://github.com/nisharj/NeuroFleetX-AI-Powered-Urban-Fleet-and-Traffic-Intelligence"
+    ]
+  ],
+  "links": [
+    [
+      "GitHub",
+      "https://github.com/nisharj"
+    ],
+    [
+      "Portfolio",
+      "https://nisharj.github.io/Personal-Portfolio/"
+    ],
+    [
+      "LeetCode",
+      "https://leetcode.com/u/Mr_God/"
+    ],
+    [
+      "GeeksforGeeks",
+      "https://www.geeksforgeeks.org/profile/mrmoham685c"
+    ]
+  ]
+}
