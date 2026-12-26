@@ -8,7 +8,7 @@ Backend developer building services and learning AWS.
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img width="100%" src="profile/cards/stack-light.svg" alt="Tech stack: Java, Spring Boot, Python, JavaScript, React, PostgreSQL, Redis, Git"></picture></p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="GitHub activity: Commits 60, PRs 12, Issues 1, Stars 3, Repos 14"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Public repository languages: JavaScript 33%, Java 21%, TypeScript 18%, HTML 18%, Other 10%"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" src="profile/cards/stats-light.svg" alt="GitHub activity: Commits 60, PRs 12, Issues 1, Stars 3, Repos 14"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" src="profile/cards/languages-light.svg" alt="Public repository languages: JavaScript 31%, Java 23%, TypeScript 20%, HTML 17%, Other 9%"></picture></p>
 
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img width="100%" src="profile/cards/projects-light.svg" alt="Featured projects"></picture></p>
 
